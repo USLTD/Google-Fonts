@@ -85,7 +85,7 @@
     },
     "license": "OFL",
     "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/alkatra/Alkatra[wght].ttf",
-    "version": "fffdadf",
+    "version": "76e9d49",
     "installer": {
         "script": [
             "if ($global) {",
