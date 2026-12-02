@@ -85,7 +85,7 @@
     },
     "license": "OFL",
     "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/alkalami/Alkalami-Regular.ttf",
-    "version": "0a732c0",
+    "version": "c0d82f4",
     "installer": {
         "script": [
             "if ($global) {",
