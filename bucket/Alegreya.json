@@ -88,7 +88,7 @@
         "https://raw.githubusercontent.com/google/fonts/main/ofl/alegreya/Alegreya[wght].ttf",
         "https://raw.githubusercontent.com/google/fonts/main/ofl/alegreya/Alegreya-Italic[wght].ttf"
     ],
-    "version": "1b1793b",
+    "version": "8a393fd",
     "installer": {
         "script": [
             "if ($global) {",
