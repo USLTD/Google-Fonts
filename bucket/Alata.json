@@ -85,7 +85,7 @@
     },
     "license": "OFL",
     "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/alata/Alata-Regular.ttf",
-    "version": "d96b718",
+    "version": "6729d84",
     "installer": {
         "script": [
             "if ($global) {",
