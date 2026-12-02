@@ -4,7 +4,7 @@
         "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/alegreyasc&per_page=1"
     },
     "homepage": "https://fonts.google.com/specimen/Alegreya+SC",
-    "version": "926dbe8",
+    "version": "0965726",
     "autoupdate": {
         "url": [
             "https://raw.githubusercontent.com/google/fonts/main/ofl/alegreyasc/AlegreyaSC-Regular.ttf",
