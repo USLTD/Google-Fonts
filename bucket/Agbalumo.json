@@ -85,7 +85,7 @@
     },
     "license": "OFL",
     "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/agbalumo/Agbalumo-Regular.ttf",
-    "version": "fffdadf",
+    "version": "81b5f6d",
     "installer": {
         "script": [
             "if ($global) {",
