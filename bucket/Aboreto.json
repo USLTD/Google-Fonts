@@ -85,7 +85,7 @@
     },
     "license": "OFL",
     "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/aboreto/Aboreto-Regular.ttf",
-    "version": "fffdadf",
+    "version": "8524394",
     "installer": {
         "script": [
             "if ($global) {",
