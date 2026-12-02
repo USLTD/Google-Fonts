@@ -92,7 +92,7 @@
         "https://raw.githubusercontent.com/google/fonts/main/ofl/akatab/Akatab-ExtraBold.ttf",
         "https://raw.githubusercontent.com/google/fonts/main/ofl/akatab/Akatab-Black.ttf"
     ],
-    "version": "0fb1bdc",
+    "version": "1719817",
     "installer": {
         "script": [
             "if ($global) {",
