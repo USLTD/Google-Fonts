@@ -88,7 +88,7 @@
         "https://raw.githubusercontent.com/google/fonts/main/ofl/aleo/Aleo[wght].ttf",
         "https://raw.githubusercontent.com/google/fonts/main/ofl/aleo/Aleo-Italic[wght].ttf"
     ],
-    "version": "fffdadf",
+    "version": "0b14642",
     "installer": {
         "script": [
             "if ($global) {",
