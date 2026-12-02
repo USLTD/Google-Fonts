@@ -85,7 +85,7 @@
     },
     "license": "OFL",
     "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/alatsi/Alatsi-Regular.ttf",
-    "version": "fffdadf",
+    "version": "ef4c619",
     "installer": {
         "script": [
             "if ($global) {",
