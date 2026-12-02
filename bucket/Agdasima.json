@@ -88,7 +88,7 @@
         "https://raw.githubusercontent.com/google/fonts/main/ofl/agdasima/Agdasima-Regular.ttf",
         "https://raw.githubusercontent.com/google/fonts/main/ofl/agdasima/Agdasima-Bold.ttf"
     ],
-    "version": "fffdadf",
+    "version": "d93c539",
     "installer": {
         "script": [
             "if ($global) {",
