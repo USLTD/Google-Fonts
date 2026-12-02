@@ -4,7 +4,7 @@
         "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/abyssinicasil&per_page=1"
     },
     "homepage": "https://fonts.google.com/specimen/Abyssinica+SIL",
-    "version": "04749d0",
+    "version": "6484ce4",
     "autoupdate": {
         "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/abyssinicasil/AbyssinicaSIL-Regular.ttf"
     },
