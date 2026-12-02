@@ -88,7 +88,7 @@
         "https://raw.githubusercontent.com/google/fonts/main/ofl/afacad/Afacad[wght].ttf",
         "https://raw.githubusercontent.com/google/fonts/main/ofl/afacad/Afacad-Italic[wght].ttf"
     ],
-    "version": "fffdadf",
+    "version": "e8d6eb7",
     "installer": {
         "script": [
             "if ($global) {",
