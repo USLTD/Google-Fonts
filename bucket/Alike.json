@@ -85,7 +85,7 @@
     },
     "license": "OFL",
     "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/alike/Alike-Regular.ttf",
-    "version": "fffdadf",
+    "version": "7257b26",
     "installer": {
         "script": [
             "if ($global) {",
