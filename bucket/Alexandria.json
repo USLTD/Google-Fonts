@@ -85,7 +85,7 @@
     },
     "license": "OFL",
     "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/alexandria/Alexandria[wght].ttf",
-    "version": "fffdadf",
+    "version": "8eef4a7",
     "installer": {
         "script": [
             "if ($global) {",
