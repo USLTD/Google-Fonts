@@ -4,7 +4,7 @@
         "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/akayatelivigala&per_page=1"
     },
     "homepage": "https://fonts.google.com/specimen/Akaya+Telivigala",
-    "version": "fffdadf",
+    "version": "2d9e074",
     "autoupdate": {
         "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/akayatelivigala/AkayaTelivigala-Regular.ttf"
     },
