@@ -85,7 +85,7 @@
     },
     "license": "OFL",
     "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/adamina/Adamina-Regular.ttf",
-    "version": "9c632d0",
+    "version": "877bb27",
     "installer": {
         "script": [
             "if ($global) {",
