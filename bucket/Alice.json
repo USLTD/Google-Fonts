@@ -85,7 +85,7 @@
     },
     "license": "OFL",
     "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/alice/Alice-Regular.ttf",
-    "version": "fffdadf",
+    "version": "e346115",
     "installer": {
         "script": [
             "if ($global) {",
