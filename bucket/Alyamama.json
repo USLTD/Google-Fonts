@@ -85,7 +85,7 @@
     },
     "license": "OFL",
     "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/alyamama/Alyamama[wght].ttf",
-    "version": "3ae0a1c",
+    "version": "37dff43",
     "installer": {
         "script": [
             "if ($global) {",
