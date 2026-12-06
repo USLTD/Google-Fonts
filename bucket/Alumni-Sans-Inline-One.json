@@ -1,20 +1,45 @@
 {
-  "checkver": {
-    "regex": "\"sha\":\\s*\"([a-f0-9]{7})",
-    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/alumnisansinlineone&per_page=1"
-  },
-  "homepage": "https://fonts.google.com/specimen/Alumni+Sans+Inline+One",
-  "version": "latest",
-  "autoupdate": {
-    "url": [
-      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisansinlineone/AlumniSansInlineOne-Regular.ttf",
-      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisansinlineone/AlumniSansInlineOne-Italic.ttf"
+  "installer": {
+    "script": [
+      "if ($global) {",
+      "    $fontInstallDir = \"$env:windir\\Fonts\"",
+      "    $registryRoot = \"HKLM\"",
+      "} else {",
+      "    $fontInstallDir = \"$env:LOCALAPPDATA\\Microsoft\\Windows\\Fonts\"",
+      "    $registryRoot = \"HKCU\"",
+      "    if (-not (Test-Path $fontInstallDir)) {",
+      "        New-Item -ItemType Directory -Path $fontInstallDir -Force | Out-Null",
+      "        # Set ACL permissions for user font directory",
+      "        $acl = Get-Acl $fontInstallDir",
+      "        $acl.SetAccessRuleProtection($false, $true)",
+      "        # Add permissions for All Application Packages",
+      "        $rule1 = New-Object System.Security.AccessControl.FileSystemAccessRule(\"S-1-15-2-1\", \"ReadAndExecute\", \"ContainerInherit,ObjectInherit\", \"None\", \"Allow\")",
+      "        $rule2 = New-Object System.Security.AccessControl.FileSystemAccessRule(\"S-1-15-2-2\", \"ReadAndExecute\", \"ContainerInherit,ObjectInherit\", \"None\", \"Allow\")",
+      "        $acl.AddAccessRule($rule1)",
+      "        $acl.AddAccessRule($rule2)",
+      "        Set-Acl -Path $fontInstallDir -AclObject $acl",
+      "    }",
+      "}",
+      "$registryKey = \"${registryRoot}:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\"",
+      "$fontFiles = Get-ChildItem \"$dir\" -Filter \"*.ttf\"",
+      "foreach ($file in $fontFiles) {",
+      "    $fontName = $file.Name.Replace($file.Extension, \" (TrueType)\")",
+      "    if ($global) {",
+      "        $fontValue = $file.Name",
+      "    } else {",
+      "        $fontValue = \"$fontInstallDir\\$($file.Name)\"",
+      "    }",
+      "    try {",
+      "        New-ItemProperty -Path $registryKey -Name $fontName -Value $fontValue -Force -ErrorAction Stop | Out-Null",
+      "        Copy-Item $file.FullName -Destination \"$fontInstallDir\\$($file.Name)\" -Force -ErrorAction Stop",
+      "        Write-Host \"Installed: $($file.Name)\" -ForegroundColor Green",
+      "    } catch {",
+      "        Write-Host \"Failed to install $($file.Name): $_\" -ForegroundColor Red",
+      "        throw",
+      "    }",
+      "}"
     ]
   },
-  "url": [
-    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisansinlineone/AlumniSansInlineOne-Regular.ttf",
-    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisansinlineone/AlumniSansInlineOne-Italic.ttf"
-  ],
   "license": "OFL",
   "uninstaller": {
     "script": [
@@ -100,50 +125,25 @@
       "}"
     ]
   },
+  "version": "latest",
   "description": "Alumni Sans Inline One font family designed by Robert Leuschke",
-  "installer": {
-    "script": [
-      "if ($global) {",
-      "    $fontInstallDir = \"$env:windir\\Fonts\"",
-      "    $registryRoot = \"HKLM\"",
-      "} else {",
-      "    $fontInstallDir = \"$env:LOCALAPPDATA\\Microsoft\\Windows\\Fonts\"",
-      "    $registryRoot = \"HKCU\"",
-      "    if (-not (Test-Path $fontInstallDir)) {",
-      "        New-Item -ItemType Directory -Path $fontInstallDir -Force | Out-Null",
-      "        # Set ACL permissions for user font directory",
-      "        $acl = Get-Acl $fontInstallDir",
-      "        $acl.SetAccessRuleProtection($false, $true)",
-      "        # Add permissions for All Application Packages",
-      "        $rule1 = New-Object System.Security.AccessControl.FileSystemAccessRule(\"S-1-15-2-1\", \"ReadAndExecute\", \"ContainerInherit,ObjectInherit\", \"None\", \"Allow\")",
-      "        $rule2 = New-Object System.Security.AccessControl.FileSystemAccessRule(\"S-1-15-2-2\", \"ReadAndExecute\", \"ContainerInherit,ObjectInherit\", \"None\", \"Allow\")",
-      "        $acl.AddAccessRule($rule1)",
-      "        $acl.AddAccessRule($rule2)",
-      "        Set-Acl -Path $fontInstallDir -AclObject $acl",
-      "    }",
-      "}",
-      "$registryKey = \"${registryRoot}:\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Fonts\"",
-      "$fontFiles = Get-ChildItem \"$dir\" -Filter \"*.ttf\"",
-      "foreach ($file in $fontFiles) {",
-      "    $fontName = $file.Name.Replace($file.Extension, \" (TrueType)\")",
-      "    if ($global) {",
-      "        $fontValue = $file.Name",
-      "    } else {",
-      "        $fontValue = \"$fontInstallDir\\$($file.Name)\"",
-      "    }",
-      "    try {",
-      "        New-ItemProperty -Path $registryKey -Name $fontName -Value $fontValue -Force -ErrorAction Stop | Out-Null",
-      "        Copy-Item $file.FullName -Destination \"$fontInstallDir\\$($file.Name)\" -Force -ErrorAction Stop",
-      "        Write-Host \"Installed: $($file.Name)\" -ForegroundColor Green",
-      "    } catch {",
-      "        Write-Host \"Failed to install $($file.Name): $_\" -ForegroundColor Red",
-      "        throw",
-      "    }",
-      "}"
-    ]
+  "checkver": {
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/alumnisansinlineone&per_page=1",
+    "regex": "\"sha\":\\s*\"([a-f0-9]{7})"
   },
   "hash": [
     "E77A9DB5E63F9316840CAB59D1364CD40334D6CD441C0B43FE2A18B2521E0E7E",
     "BA98FE1A9AA70F60417851B357882E0275A3F586FF4039C8F258B4AF638171FF"
+  ],
+  "homepage": "https://fonts.google.com/specimen/Alumni+Sans+Inline+One",
+  "autoupdate": {
+    "url": [
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisansinlineone/AlumniSansInlineOne-Regular.ttf",
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisansinlineone/AlumniSansInlineOne-Italic.ttf"
+    ]
+  },
+  "url": [
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisansinlineone/AlumniSansInlineOne-Regular.ttf",
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisansinlineone/AlumniSansInlineOne-Italic.ttf"
   ]
 }
