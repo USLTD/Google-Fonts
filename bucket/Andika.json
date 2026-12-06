@@ -90,7 +90,7 @@
         "https://raw.githubusercontent.com/google/fonts/main/ofl/andika/Andika-Bold.ttf",
         "https://raw.githubusercontent.com/google/fonts/main/ofl/andika/Andika-BoldItalic.ttf"
     ],
-    "version": "fffdadf",
+    "version": "1cdd713",
     "installer": {
         "script": [
             "if ($global) {",
