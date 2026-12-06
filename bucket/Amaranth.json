@@ -90,7 +90,7 @@
         "https://raw.githubusercontent.com/google/fonts/main/ofl/amaranth/Amaranth-Bold.ttf",
         "https://raw.githubusercontent.com/google/fonts/main/ofl/amaranth/Amaranth-BoldItalic.ttf"
     ],
-    "version": "8a0ccff",
+    "version": "2e5fa2e",
     "installer": {
         "script": [
             "if ($global) {",
