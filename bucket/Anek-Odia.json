@@ -1,4 +1,10 @@
 {
+  "autoupdate": {
+    "url": [
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/anekodia/AnekOdia[wdth,wght].ttf"
+    ]
+  },
+  "homepage": "https://fonts.google.com/specimen/Anek+Odia",
   "installer": {
     "script": [
       "if ($global) {",
@@ -40,7 +46,14 @@
       "}"
     ]
   },
-  "license": "OFL",
+  "description": "Anek Odia font family designed by Ek Type",
+  "hash": [
+    "673BB6E51B71AF1DE1F11F9A547A3A58C50A6FA32D480958E1EF0F06980CA45F"
+  ],
+  "version": "latest",
+  "url": [
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/anekodia/AnekOdia[wdth,wght].ttf"
+  ],
   "uninstaller": {
     "script": [
       "if ($global) {",
@@ -125,22 +138,9 @@
       "}"
     ]
   },
-  "version": "latest",
-  "description": "Anek Odia font family designed by Ek Type",
+  "license": "OFL",
   "checkver": {
-    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/anekodia&per_page=1",
-    "regex": "\"sha\":\\s*\"([a-f0-9]{7})"
-  },
-  "hash": [
-    "673BB6E51B71AF1DE1F11F9A547A3A58C50A6FA32D480958E1EF0F06980CA45F"
-  ],
-  "homepage": "https://fonts.google.com/specimen/Anek+Odia",
-  "autoupdate": {
-    "url": [
-      "https://raw.githubusercontent.com/google/fonts/main/ofl/anekodia/AnekOdia[wdth,wght].ttf"
-    ]
-  },
-  "url": [
-    "https://raw.githubusercontent.com/google/fonts/main/ofl/anekodia/AnekOdia[wdth,wght].ttf"
-  ]
+    "regex": "\"sha\":\\s*\"([a-f0-9]{7})",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/anekodia&per_page=1"
+  }
 }

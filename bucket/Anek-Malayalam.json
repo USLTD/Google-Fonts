@@ -1,4 +1,10 @@
 {
+  "autoupdate": {
+    "url": [
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/anekmalayalam/AnekMalayalam[wdth,wght].ttf"
+    ]
+  },
+  "homepage": "https://fonts.google.com/specimen/Anek+Malayalam",
   "installer": {
     "script": [
       "if ($global) {",
@@ -40,7 +46,14 @@
       "}"
     ]
   },
-  "license": "OFL",
+  "description": "Anek Malayalam font family designed by Ek Type",
+  "hash": [
+    "319CCD3DC61AFCE2A5F2E5F3CE16F555C1F385390E80D12AF7B9D017DD4993FE"
+  ],
+  "version": "latest",
+  "url": [
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/anekmalayalam/AnekMalayalam[wdth,wght].ttf"
+  ],
   "uninstaller": {
     "script": [
       "if ($global) {",
@@ -125,22 +138,9 @@
       "}"
     ]
   },
-  "version": "latest",
-  "description": "Anek Malayalam font family designed by Ek Type",
+  "license": "OFL",
   "checkver": {
-    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/anekmalayalam&per_page=1",
-    "regex": "\"sha\":\\s*\"([a-f0-9]{7})"
-  },
-  "hash": [
-    "319CCD3DC61AFCE2A5F2E5F3CE16F555C1F385390E80D12AF7B9D017DD4993FE"
-  ],
-  "homepage": "https://fonts.google.com/specimen/Anek+Malayalam",
-  "autoupdate": {
-    "url": [
-      "https://raw.githubusercontent.com/google/fonts/main/ofl/anekmalayalam/AnekMalayalam[wdth,wght].ttf"
-    ]
-  },
-  "url": [
-    "https://raw.githubusercontent.com/google/fonts/main/ofl/anekmalayalam/AnekMalayalam[wdth,wght].ttf"
-  ]
+    "regex": "\"sha\":\\s*\"([a-f0-9]{7})",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/anekmalayalam&per_page=1"
+  }
 }

@@ -1,4 +1,11 @@
 {
+  "autoupdate": {
+    "url": [
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisans/AlumniSans[wght].ttf",
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisans/AlumniSans-Italic[wght].ttf"
+    ]
+  },
+  "homepage": "https://fonts.google.com/specimen/Alumni+Sans",
   "installer": {
     "script": [
       "if ($global) {",
@@ -40,7 +47,16 @@
       "}"
     ]
   },
-  "license": "OFL",
+  "description": "Alumni Sans font family designed by Robert Leuschke",
+  "hash": [
+    "9255D5201C7ABA5BF1BDE1E8521F0FEE691F0588B83F40DB228A5F9BBAACFBC4",
+    "2AD29364C0841C2057EEE44B3D13DEB2AF74D3F13E14BC519A8DFD4142C1AD54"
+  ],
+  "version": "latest",
+  "url": [
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisans/AlumniSans[wght].ttf",
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisans/AlumniSans-Italic[wght].ttf"
+  ],
   "uninstaller": {
     "script": [
       "if ($global) {",
@@ -125,25 +141,9 @@
       "}"
     ]
   },
-  "version": "latest",
-  "description": "Alumni Sans font family designed by Robert Leuschke",
+  "license": "OFL",
   "checkver": {
-    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/alumnisans&per_page=1",
-    "regex": "\"sha\":\\s*\"([a-f0-9]{7})"
-  },
-  "hash": [
-    "9255D5201C7ABA5BF1BDE1E8521F0FEE691F0588B83F40DB228A5F9BBAACFBC4",
-    "2AD29364C0841C2057EEE44B3D13DEB2AF74D3F13E14BC519A8DFD4142C1AD54"
-  ],
-  "homepage": "https://fonts.google.com/specimen/Alumni+Sans",
-  "autoupdate": {
-    "url": [
-      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisans/AlumniSans[wght].ttf",
-      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisans/AlumniSans-Italic[wght].ttf"
-    ]
-  },
-  "url": [
-    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisans/AlumniSans[wght].ttf",
-    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisans/AlumniSans-Italic[wght].ttf"
-  ]
+    "regex": "\"sha\":\\s*\"([a-f0-9]{7})",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/alumnisans&per_page=1"
+  }
 }

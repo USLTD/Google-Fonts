@@ -1,4 +1,10 @@
 {
+  "autoupdate": {
+    "url": [
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/aneklatin/AnekLatin[wdth,wght].ttf"
+    ]
+  },
+  "homepage": "https://fonts.google.com/specimen/Anek+Latin",
   "installer": {
     "script": [
       "if ($global) {",
@@ -40,7 +46,14 @@
       "}"
     ]
   },
-  "license": "OFL",
+  "description": "Anek Latin font family designed by Ek Type",
+  "hash": [
+    "EF7077ABF2166ADD6AB6A64B4A4A4407859BF4F9E5B9058B51AC01ADA136B295"
+  ],
+  "version": "latest",
+  "url": [
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/aneklatin/AnekLatin[wdth,wght].ttf"
+  ],
   "uninstaller": {
     "script": [
       "if ($global) {",
@@ -125,22 +138,9 @@
       "}"
     ]
   },
-  "version": "latest",
-  "description": "Anek Latin font family designed by Ek Type",
+  "license": "OFL",
   "checkver": {
-    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/aneklatin&per_page=1",
-    "regex": "\"sha\":\\s*\"([a-f0-9]{7})"
-  },
-  "hash": [
-    "EF7077ABF2166ADD6AB6A64B4A4A4407859BF4F9E5B9058B51AC01ADA136B295"
-  ],
-  "homepage": "https://fonts.google.com/specimen/Anek+Latin",
-  "autoupdate": {
-    "url": [
-      "https://raw.githubusercontent.com/google/fonts/main/ofl/aneklatin/AnekLatin[wdth,wght].ttf"
-    ]
-  },
-  "url": [
-    "https://raw.githubusercontent.com/google/fonts/main/ofl/aneklatin/AnekLatin[wdth,wght].ttf"
-  ]
+    "regex": "\"sha\":\\s*\"([a-f0-9]{7})",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/aneklatin&per_page=1"
+  }
 }

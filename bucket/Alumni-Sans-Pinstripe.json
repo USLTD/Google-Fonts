@@ -1,4 +1,11 @@
 {
+  "autoupdate": {
+    "url": [
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisanspinstripe/AlumniSansPinstripe-Regular.ttf",
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisanspinstripe/AlumniSansPinstripe-Italic.ttf"
+    ]
+  },
+  "homepage": "https://fonts.google.com/specimen/Alumni+Sans+Pinstripe",
   "installer": {
     "script": [
       "if ($global) {",
@@ -40,7 +47,16 @@
       "}"
     ]
   },
-  "license": "OFL",
+  "description": "Alumni Sans Pinstripe font family designed by Robert Leuschke",
+  "hash": [
+    "C00BC8D641F2DDC444BBB9A07125F4EB1E6EDA0384A896196AD0C7BE0A9CFEEA",
+    "5639E0D5BFEC3719F127139D232C60C42AA3AE661B580E405E6A9B06002AB6BE"
+  ],
+  "version": "latest",
+  "url": [
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisanspinstripe/AlumniSansPinstripe-Regular.ttf",
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisanspinstripe/AlumniSansPinstripe-Italic.ttf"
+  ],
   "uninstaller": {
     "script": [
       "if ($global) {",
@@ -125,25 +141,9 @@
       "}"
     ]
   },
-  "version": "latest",
-  "description": "Alumni Sans Pinstripe font family designed by Robert Leuschke",
+  "license": "OFL",
   "checkver": {
-    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/alumnisanspinstripe&per_page=1",
-    "regex": "\"sha\":\\s*\"([a-f0-9]{7})"
-  },
-  "hash": [
-    "C00BC8D641F2DDC444BBB9A07125F4EB1E6EDA0384A896196AD0C7BE0A9CFEEA",
-    "5639E0D5BFEC3719F127139D232C60C42AA3AE661B580E405E6A9B06002AB6BE"
-  ],
-  "homepage": "https://fonts.google.com/specimen/Alumni+Sans+Pinstripe",
-  "autoupdate": {
-    "url": [
-      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisanspinstripe/AlumniSansPinstripe-Regular.ttf",
-      "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisanspinstripe/AlumniSansPinstripe-Italic.ttf"
-    ]
-  },
-  "url": [
-    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisanspinstripe/AlumniSansPinstripe-Regular.ttf",
-    "https://raw.githubusercontent.com/google/fonts/main/ofl/alumnisanspinstripe/AlumniSansPinstripe-Italic.ttf"
-  ]
+    "regex": "\"sha\":\\s*\"([a-f0-9]{7})",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/alumnisanspinstripe&per_page=1"
+  }
 }

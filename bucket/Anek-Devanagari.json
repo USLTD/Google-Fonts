@@ -1,4 +1,10 @@
 {
+  "autoupdate": {
+    "url": [
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/anekdevanagari/AnekDevanagari[wdth,wght].ttf"
+    ]
+  },
+  "homepage": "https://fonts.google.com/specimen/Anek+Devanagari",
   "installer": {
     "script": [
       "if ($global) {",
@@ -40,7 +46,14 @@
       "}"
     ]
   },
-  "license": "OFL",
+  "description": "Anek Devanagari font family designed by Ek Type",
+  "hash": [
+    "B88CF0FF5705599B2F16FCE4BA9CE2029F76106DD24F0419976C417D89F20888"
+  ],
+  "version": "latest",
+  "url": [
+    "https://raw.githubusercontent.com/google/fonts/main/ofl/anekdevanagari/AnekDevanagari[wdth,wght].ttf"
+  ],
   "uninstaller": {
     "script": [
       "if ($global) {",
@@ -125,22 +138,9 @@
       "}"
     ]
   },
-  "version": "latest",
-  "description": "Anek Devanagari font family designed by Ek Type",
+  "license": "OFL",
   "checkver": {
-    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/anekdevanagari&per_page=1",
-    "regex": "\"sha\":\\s*\"([a-f0-9]{7})"
-  },
-  "hash": [
-    "B88CF0FF5705599B2F16FCE4BA9CE2029F76106DD24F0419976C417D89F20888"
-  ],
-  "homepage": "https://fonts.google.com/specimen/Anek+Devanagari",
-  "autoupdate": {
-    "url": [
-      "https://raw.githubusercontent.com/google/fonts/main/ofl/anekdevanagari/AnekDevanagari[wdth,wght].ttf"
-    ]
-  },
-  "url": [
-    "https://raw.githubusercontent.com/google/fonts/main/ofl/anekdevanagari/AnekDevanagari[wdth,wght].ttf"
-  ]
+    "regex": "\"sha\":\\s*\"([a-f0-9]{7})",
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/anekdevanagari&per_page=1"
+  }
 }
