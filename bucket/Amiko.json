@@ -89,7 +89,7 @@
         "https://raw.githubusercontent.com/google/fonts/main/ofl/amiko/Amiko-SemiBold.ttf",
         "https://raw.githubusercontent.com/google/fonts/main/ofl/amiko/Amiko-Bold.ttf"
     ],
-    "version": "f53cebf",
+    "version": "1c7a31d",
     "installer": {
         "script": [
             "if ($global) {",
