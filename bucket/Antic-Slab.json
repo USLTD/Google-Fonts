@@ -2,14 +2,12 @@
   "url": [
     "https://raw.githubusercontent.com/google/fonts/main/ofl/anticslab/AnticSlab-Regular.ttf"
   ],
-  "hash": [
-    "BEA5831A412CCF18BF34612A575D908B7892C4669FA91B80405CBA508FC32A56"
-  ],
-  "description": "Antic Slab font family designed by Santiago Orozco",
   "checkver": {
-    "regex": "\"sha\":\\s*\"([a-f0-9]{7})",
-    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/anticslab&per_page=1"
+    "url": "https://api.github.com/repos/google/fonts/commits?path=ofl/anticslab&per_page=1",
+    "regex": "\"sha\":\\s*\"([a-f0-9]{7})"
   },
+  "license": "OFL",
+  "description": "Antic Slab font family designed by Santiago Orozco",
   "installer": {
     "script": [
       "if ($global) {",
@@ -52,11 +50,6 @@
     ]
   },
   "version": "latest",
-  "autoupdate": {
-    "url": [
-      "https://raw.githubusercontent.com/google/fonts/main/ofl/anticslab/AnticSlab-Regular.ttf"
-    ]
-  },
   "uninstaller": {
     "script": [
       "if ($global) {",
@@ -141,6 +134,13 @@
       "}"
     ]
   },
-  "homepage": "https://fonts.google.com/specimen/Antic+Slab",
-  "license": "OFL"
+  "hash": [
+    "BEA5831A412CCF18BF34612A575D908B7892C4669FA91B80405CBA508FC32A56"
+  ],
+  "autoupdate": {
+    "url": [
+      "https://raw.githubusercontent.com/google/fonts/main/ofl/anticslab/AnticSlab-Regular.ttf"
+    ]
+  },
+  "homepage": "https://fonts.google.com/specimen/Antic+Slab"
 }
